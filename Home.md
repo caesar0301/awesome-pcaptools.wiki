@@ -167,6 +167,8 @@ mailing list requested a similar application... so here it is.
 It would be fun to update it and work on it again if there's any interest.
 https://bitbucket.org/nathanj/ecap/wiki
 
+* AIEngine
+   AIEngine is a next generation interactive/programmable packet inspection engine with capabilities of learning without any human intervention, NIDS functionality, DNS domain classification, network collector and many others. AIEngine also helps network/security professionals to identify traffic and develop signatures for use them on NIDS, Firewalls, Traffic classifiers and so on. Available on https://bitbucket.org/camp0/aiengine
 * Network Expect
 
   Network Expect is a framework that allows to easily build tools that can 
